@@ -1,0 +1,26 @@
+// Shared parameters for the original Web Audio engine.
+export const settings = {
+	tracking: { buzz: 0.11, release: 0.084 },
+	contactBurst: 1.35,
+	fragmentSeconds: 0.85,
+	master: 0.38,
+	fadeOut: 0.18,
+	metal: 0.115,
+	tuned: 0.095,
+	traceSeconds: 0.48,
+	releaseLag: 0.045,
+	detuneSeconds: 0.55,
+	reverb: 0.12,
+	gallery: {
+		loopBlend: 1.2,
+		rates: [0.62, 0.81],
+		idleGain: 0.014,
+		motionGain: 0.024,
+		idleHz: 245,
+		motionHz: 620,
+		proximityHz: 230,
+		roomsPerSecond: 1.6,
+		response: 0.19,
+		crossfade: 0.36,
+	},
+};

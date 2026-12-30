@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>SEED — Spatial Gallery</title>
+	<link rel="icon" href="data:," />
+	<link rel="license" href="../DepthScrollEffects-main/LICENSE" />
+	<link rel="license" href="../src/gallery/material/LICENSE.md" />
+	<link rel="stylesheet" href="../DepthScrollEffects-main/css/panel.css" />
+	<link rel="stylesheet" href="style.css" />
+	<body data-phase="arrival">
+		<canvas id="rooms" aria-label="Scroll to explore. Select a noise picture or press Enter."></canvas>
+		<div id="guide">Scroll to explore · Select a picture</div>
+		<aside id="curation" hidden>
+			<article>
+				<img hidden alt="" />
+				<h2></h2>
+				<p></p>
+			</article>
+		</aside>
+		<main hidden>
+			<nav>
+				<button id="sound" aria-label="Mute sound">
+					<svg
+						width="20"
+						height="20"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="1.4"
+					>
+						<path d="M3 9h4l5-4v14l-5-4H3Z" />
+						<path class="waves" d="M16 9q3 3 0 6M19 6q6 6 0 12" />
+						<path class="mute" d="m16 9 6 6m0-6-6 6" />
+					</svg>
+				</button>
+			</nav>
+			<button id="art" aria-label="Return to gallery">
+				<canvas></canvas><video playsinline muted preload="auto"></video>
+			</button>
+			<figcaption></figcaption>
+			<div id="hint"></div>
+		</main>
+		<div id="logo">SEED</div>
+		<script src="../DepthScrollEffects-main/js/gsap.min.js"></script>
+		<script src="../DepthScrollEffects-main/js/lenis.min.js"></script>
+		<script type="module" src="main.js"></script>
+	</body>
+</html>

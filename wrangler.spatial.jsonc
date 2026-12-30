@@ -1,0 +1,10 @@
+{
+  "name": "seeed-land",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "routes": [{ "pattern": "seeed.land", "custom_domain": true }],
+  "preview_urls": false,
+  "assets": { "directory": "./.spatial-assets" },
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "seed-gallery-media" }]
+}
